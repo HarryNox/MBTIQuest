@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5f6b78462640649058cd6fdae7dccb4f, type: 3}
+  m_Name: Status_Poison
+  m_EditorClassIdentifier: Assembly-CSharp::StatusEffectData
+  effectName: "\u6BD2"
+  description: "\u6BCE\u30BF\u30FC\u30F3HP\u304C\u6E1B\u308B"
+  hpChangePerTurn: -5
+  attackModifier: 0
+  defenseModifier: 0
+  durationTurns: 3
+  effectParticles: {fileID: 0}
+  effectIcon: {fileID: 0}

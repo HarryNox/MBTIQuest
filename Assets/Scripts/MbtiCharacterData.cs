@@ -10,6 +10,10 @@ public class MbtiCharacterData : ScriptableObject
     public string hiddenRole;
     public int baseHP;
     public int baseAttack;
+    public int baseMagic;
     public int baseDefense;
     public Sprite characterSprite;
+    
+    [Header("Skills")]
+    public System.Collections.Generic.List<SkillData> skills;
 }

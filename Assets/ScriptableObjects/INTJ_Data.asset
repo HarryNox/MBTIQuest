@@ -19,4 +19,6 @@ MonoBehaviour:
   baseHP: 0
   baseAttack: 0
   baseDefense: 0
-  characterSprite: {fileID: 0}
+  characterSprite: {fileID: 8166710274925509176, guid: da15d32031357496d9bb6e3b7bc963e7, type: 3}
+  skills:
+  - {fileID: 11400000, guid: c62631aba015d40b2a8a57556a8a3fcc, type: 2}

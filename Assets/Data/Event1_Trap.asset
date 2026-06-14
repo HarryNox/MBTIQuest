@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7c8cff31ff84643a6a214b34234ecc5c, type: 3}
+  m_Name: Event1_Trap
+  m_EditorClassIdentifier: Assembly-CSharp::GameEventData
+  eventName: "\u843D\u3068\u3057\u7A74"
+  eventText: "\u7F60\u306B\u304B\u304B\u3063\u305F\uFF01\u5168\u54E1\u306EHP\u304C5\u6E1B\u3063\u305F\uFF01"
+  eventType: 2
+  hpChange: -5
+  appliedStatuses: []
+  enemyToFight: {fileID: 0}
+  requiredCharacter: {fileID: 0}
